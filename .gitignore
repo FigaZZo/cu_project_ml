@@ -1,0 +1,27 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Jupyter and local caches
+.ipynb_checkpoints/
+.cache/
+
+# Keep the original dataset archive; ignore extracted data and incomplete downloads.
+/data/*
+!/data/data_graduates_university_124_v20250709_csv.zip
+data_graduates_university_124_v20250709.csv
+data_graduates_university_specialty_124_v20250709.csv
+*.part
+
+# CatBoost training artifacts
+catboost_info/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
